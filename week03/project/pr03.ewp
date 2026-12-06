@@ -1636,6 +1636,18 @@
         </settings>
     </configuration>
     <file>
+        <name>$PROJ_DIR$\arraylab.c</name>
+    </file>
+    <file>
+        <name>$PROJ_DIR$\device_config.c</name>
+    </file>
+    <file>
+        <name>$PROJ_DIR$\lifetime-debug.C</name>
+    </file>
+    <file>
         <name>$PROJ_DIR$\main.c</name>
+    </file>
+    <file>
+        <name>$PROJ_DIR$\qualifier_lab.c</name>
     </file>
 </project>
