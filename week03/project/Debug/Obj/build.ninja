@@ -20,8 +20,15 @@ rule browsedata
 
 
 #Build steps
+build arraylab.pbi : index arraylab.xcl
+build device_config.pbi : index device_config.xcl
+build lifetime-debug.pbi : index lifetime-debug.xcl
 build main.pbi : index main.xcl
-build pr03.pbd : link main.pbi
+build qualifier_lab.pbi : index qualifier_lab.xcl
+build pr03_part0.pbi : link arraylab.pbi device_config.pbi
+build pr03_part1.pbi : link lifetime-debug.pbi main.pbi
+build pr03_part2.pbi : link qualifier_lab.pbi
+build pr03.pbd : link pr03_part0.pbi pr03_part1.pbi pr03_part2.pbi
 build pr03.pbw : browsedata pr03.pbd
 
 
